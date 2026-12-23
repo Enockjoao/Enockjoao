@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00C4B4&center=true&vCenter=true&width=700&lines=Jo%C3%A3o+Victor+Enock;Engenheiro+de+Dados+%26+Automa%C3%A7%C3%A3o;Data+%26+Automation+Engineer;ETL+%7C+RPA+%7C+IA+%7C+.NET" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00C4B4&center=true&vCenter=true&width=700&lines=Jo%C3%A3o+Victor+Enock;Desenvolvedor+Full+Stack+J%C3%BAnior;Dados+%7C+Automa%C3%A7%C3%A3o+%7C+Salesforce;C%23+.NET+%7C+Python+%7C+SQL+%7C+Rails" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -19,44 +19,50 @@
 
 ### 👋 Sobre Mim
 
-**Engenheiro de Dados e Automação** focado em projetar, construir e escalar **pipelines de dados (ETL/ELT)**, arquiteturas de ingestão e sistemas de **hiperautomação (RPA)**.
+**Desenvolvedor Full Stack Júnior** formado em **Análise e Desenvolvimento de Sistemas (ADS)**, com foco na construção e manutenção de aplicações **Web e Desktop**, **APIs REST**, **bancos de dados relacionais (SQL)** e **automação de processos (RPA)**.
 
-Atuo na interseção entre **Engenharia de Dados**, **Engenharia de Software** e **Inteligência Artificial**, transformando fluxos operacionais complexos em processos autônomos e orientados a dados.
+Atuo na interseção entre **Engenharia de Software**, **Engenharia de Dados**, **Inteligência Artificial** e **CRM Salesforce**, transformando fluxos operacionais complexos em soluções práticas, confiáveis e orientadas a dados.
 
-Antes de consolidar essa atuação, acumulei **8 anos de experiência** em operações de missão crítica no **Exército Brasileiro** e na gestão estratégica do **Tribunal Regional Federal da 1ª Região (TRF1)**. Essa vivência me deu rigor analítico, governança de dados e foco absoluto em confiabilidade e disponibilidade de sistemas em produção.
+Atualmente aprofundo meus conhecimentos com pós-graduações em **Administração de Bancos de Dados (DBA)** e **Análise de Dados**, além de trilhas e projetos práticos no ecossistema **Salesforce** (Administração e Desenvolvimento). Antes da transição para a área de tecnologia, acumulei **8 anos de experiência** no **Exército Brasileiro** e atuação como assistente adjunto requisitado no **Tribunal Regional Federal da 1ª Região (TRF1)** — vivência que trouxe disciplina, rigor analítico e foco em resolução de problemas sob pressão.
 
 ---
 
-### 🚀 Principais Entregas
+### 🚀 Principais Frentes & Entregas
 
 | Área | Entrega |
 |------|--------|
-| **Engenharia de Dados & IA (RAG)** | Pipelines ETL de grandes volumes de documentos jurídicos não estruturados usando **Python + Google Gemini + RAG**. Processou **+10.000 processos** no TRF1. |
-| **Engenharia de Software & APIs** | APIs RESTful de alta performance em **C# / .NET 10** (Clean Architecture + SOLID) — exemplo: *Lead Intelligence API*. |
-| **Automação de Processos (RPA)** | Orquestração de robôs e fluxos corporativos de ponta a ponta com **Power Automate**, **UiPath** e scripts customizados (Windows / Linux / WSL2). |
+| **Desenvolvimento Full Stack & APIs** | Aplicações web e APIs REST em **C# / .NET 10** (POO, Clean Architecture), **Ruby on Rails** (MVC, autenticação, painéis administrativos) e front-end responsivo (**HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS**). |
+| **Engenharia de Dados & IA** | Extração, triagem e processamento de documentos jurídicos em PDF com **Python + Google Gemini + SQL** (*PJE_AI_Processor* no TRF1). |
+| **Automação de Processos (RPA)** | Orquestração de robôs e fluxos corporativos com **Power Automate Desktop**, **UiPath** e scripts customizados (Windows / Linux / WSL2). |
+| **Salesforce (Estudos & Portfólio)** | Modelagem de dados customizada, **Sales Cloud**, **Service Cloud**, **Flow Builder**, **SOQL**, relatórios e painéis no projeto **PetSphere**. |
 
 ---
 
 ### 🛠️ Stack Tecnológica
 
-#### Engenharia de Dados & Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+#### Back-end & Bancos de Dados
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-#### Automação, IA & Cloud
+#### Front-end & UX
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+#### Automação, IA, Salesforce & Ferramentas
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-#### Outros
-![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
@@ -67,10 +73,9 @@ Antes de consolidar essa atuação, acumulei **8 anos de experiência** em opera
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Analisador de Documentos Jurídicos (RAG)</h3>
+      <h3>🤖 Analisador de Documentos Jurídicos (PJE_AI_Processor)</h3>
       <p>
-        Pipeline de <strong>ETL + RAG</strong> com <strong>Python + Google Gemini</strong> para análise automatizada de processos judiciais.<br>
-        Processou mais de <strong>10.000 casos</strong> no TRF1, eliminando gargalos de triagem manual.
+        Aplicação desktop e pipeline com <strong>Python + PyPDF2 + CustomTkinter + Google Gemini</strong> para extração de texto e triagem automatizada de processos judiciais em PDF no TRF1.
       </p>
       <p>
         <a href="https://github.com/Enockjoao/PJE_AI_Processor">
@@ -79,23 +84,23 @@ Antes de consolidar essa atuação, acumulei **8 anos de experiência** em opera
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Automações PJE (RPA)</h3>
+      <h3>🔌 Lead Intelligence API / TaskFlow-API</h3>
       <p>
-        Orquestração de fluxos com <strong>Power Automate Desktop</strong> e scripts customizados para o sistema processual eletrônico (PJE), reduzindo drasticamente o tempo de tarefas operacionais.
+        APIs RESTful em <strong>C# / .NET 10</strong> aplicando POO, Clean Architecture e princípios SOLID para gestão de tarefas, qualificação inteligente de leads e persistência de dados.
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔌 Lead Intelligence API</h3>
+      <h3>🌐 Ministério Promessa nas Nações</h3>
       <p>
-        API RESTful de alta performance em <strong>C# / .NET 10</strong> com Clean Architecture e SOLID para segmentação e qualificação inteligente de leads.
+        Aplicação fullstack em <strong>Ruby on Rails + MySQL + Bootstrap/Tailwind CSS</strong> seguindo o padrão MVC, com autenticação (Devise), gestão de eventos, painel administrativo e integração com WhatsApp.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Ministério Promessa nas Nações</h3>
+      <h3>🐾 PetSphere (Salesforce CRM)</h3>
       <p>
-        Aplicação fullstack em <strong>Ruby on Rails + Bootstrap</strong> para gestão completa de ministérios, eventos e integração com WhatsApp.
+        Aplicação customizada em estudo prático na plataforma <strong>Salesforce</strong> (Sales Cloud, Lightning App Builder, Flow Builder e SOQL) para gestão de clínica veterinária e adoção de animais.
       </p>
     </td>
   </tr>
@@ -139,6 +144,6 @@ Antes de consolidar essa atuação, acumulei **8 anos de experiência** em opera
 </p>
 
 <p align="center">
-  <strong>Disponível para oportunidades em Engenharia de Dados, Automação e IA</strong><br>
-  Brasília • Brasil 🇧🇷
+  <strong>Disponível para oportunidades em Desenvolvimento Full Stack Júnior, Dados, Automação e Salesforce</strong><br>
+  Home Office / Brasília • Brasil 🇧🇷
 </p>
